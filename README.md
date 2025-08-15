@@ -1,5 +1,7 @@
 # OSV-Scanner Demo (Python + Node)
 
+Documentação detalhado em: https://www.notion.so/Guia-de-Refer-ncia-OSV-Scanner-v2-250fb967ef2280e79568e0e767b15419
+
 Este pacote contém dois projetos **intencionalmente vulneráveis** para demonstração do OSV-Scanner:
 
 - `python/` com `requirements.txt` (Flask 1.0, Jinja2 2.11.2, MarkupSafe 1.1.1, urllib3 1.25.9, requests 2.19.1)
